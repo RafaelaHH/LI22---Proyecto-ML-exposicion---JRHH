@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+
+# Copias locales del dataset y particiones regenerables.
+/data/raw/crop_yield_dataset.csv
+/data/raw/crop_yield_dataset_with_provenance.csv
+/data/processed/crop_yield_clean.csv
+/data/processed/train.csv
+/data/processed/test.csv
